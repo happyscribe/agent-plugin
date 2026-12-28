@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.happyscribe/happyscribe",
+  "title": "HappyScribe",
+  "description": "Transcribe audio and video to text, add and translate subtitles, and get AI meeting notes",
+  "version": "2.0.0",
+  "websiteUrl": "https://www.happyscribe.com/integrations/mcp",
+  "repository": {
+    "url": "https://github.com/happyscribe/agent-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/happyscribe/agent-plugin/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.happyscribe.com/mcp"
+    }
+  ]
+}

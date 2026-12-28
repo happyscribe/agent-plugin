@@ -1,28 +1,40 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "happyscribe",
-  "version": "1.0.0",
-  "description": "Transcribe audio and video, and search, summarize and quote-check your meeting notes and transcripts with HappyScribe.",
+  "version": "2.0.0",
+  "description": "Transcribe audio to text and video to text, add subtitles to a video, translate transcripts and subtitles, and get AI meeting notes with HappyScribe.",
   "author": {
     "name": "HappyScribe",
     "email": "support@happyscribe.com",
     "url": "https://www.happyscribe.com"
   },
-  "homepage": "https://help.happyscribe.com/en/articles/13927840-what-is-happyscribe-mcp",
   "license": "MIT",
   "repository": "https://github.com/happyscribe/agent-plugin",
   "keywords": [
     "happyscribe",
     "transcription",
-    "speech-to-text",
-    "meeting-notes",
-    "ai-notetaker",
+    "transcribe audio to text",
+    "video to text",
+    "audio to text",
+    "speech to text",
+    "transcript generator",
     "subtitles",
+    "subtitle generator",
+    "add subtitles to video",
     "captions",
-    "quotes",
-    "journalism",
-    "mcp",
-    "agent-plugin",
-    "agent-skills"
-  ]
+    "srt",
+    "vtt",
+    "translate video",
+    "translate subtitles",
+    "translate audio",
+    "video summarizer",
+    "meeting notes",
+    "ai notetaker",
+    "meeting summary",
+    "interview transcription",
+    "zoom",
+    "google meet",
+    "microsoft teams"
+  ],
+  "homepage": "https://www.happyscribe.com"
 }
