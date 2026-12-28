@@ -1,0 +1,24 @@
+{
+  "name": "happyscribe",
+  "owner": {
+    "name": "HappyScribe",
+    "email": "support@happyscribe.com"
+  },
+  "description": "Transcribe audio to text and video to text, add subtitles to a video, translate transcripts and subtitles, and get AI meeting notes with HappyScribe.",
+  "plugins": [
+    {
+      "name": "happyscribe",
+      "source": "./",
+      "description": "Transcribe audio to text and video to text, add subtitles to a video, translate transcripts and subtitles, and get AI meeting notes with HappyScribe.",
+      "category": "productivity",
+      "tags": [
+        "Media and entertainment",
+        "Music and podcasts",
+        "Communication",
+        "Education",
+        "Sales",
+        "Marketing"
+      ]
+    }
+  ]
+}
